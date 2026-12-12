@@ -4,7 +4,7 @@ A Vietnamese ocean tower defense game. The playable game is in `index.html`.
 
 ## Play
 
-The site is published with GitHub Pages after each push to `main`.
+The repository includes a GitHub Pages deployment workflow. Enable Pages in **Settings → Pages** and select **GitHub Actions** as the build source; pushes to `main` will then publish the site.
 
 ## Run locally
 
